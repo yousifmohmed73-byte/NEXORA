@@ -1,9 +1,12 @@
-
 {
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "framework": "vite",
   "rewrites": [
+    {
+      "source": "/api/:__route*",
+      "destination": "/api/router?__route=:__route*"
+    },
     {
       "source": "/(.*)",
       "destination": "/index.html"
